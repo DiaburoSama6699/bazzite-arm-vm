@@ -3,6 +3,6 @@ mountpoint = "/"
 minsize = "60 GiB"
 
 [[customizations.user]]
-name = "ARM KDE"
-password = "ARM.KDE.BAZZITE"
+name = "ARMKDE"
+password = "ARMKDELINUX"
 groups = ["wheel"]
