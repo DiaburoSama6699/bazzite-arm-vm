@@ -18,8 +18,7 @@ RUN dnf -y install \
     && dnf clean all
 
 # Boot into graphical desktop by default
-RUN systemctl set-default graphical.target && \
-    systemctl enable sddm
+RUN systemctl set-default graphical.target
 
 # Add Flathub system-wide on first boot
 RUN mkdir -p /etc/flatpak/remotes.d && \
