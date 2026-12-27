@@ -1,0 +1,8 @@
+[customizations.filesystem]
+mountpoint = "/"
+minsize = "60 GiB"
+
+[[customizations.user]]
+name = "KDE Bazzite"
+password = "Linux.Kde.Bazzite"
+groups = ["wheel"]
